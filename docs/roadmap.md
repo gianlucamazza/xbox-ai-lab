@@ -1,6 +1,6 @@
 # Roadmap operativa — Xbox AI Lab
 
-Snapshot verificato il 7 novembre 2026. Repository e preview restano privati. Stato delle attività distinto dai risultati tecnici: nessuna delle nove issue è dichiarata completata.
+Snapshot verificato il 7 novembre 2026. La preview resta privata. Stato delle attività distinto dai risultati tecnici: nessuna delle nove issue è dichiarata completata.
 
 ## Stato osservato
 

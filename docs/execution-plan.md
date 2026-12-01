@@ -1,6 +1,6 @@
 # Xbox AI Lab — Piano esecutivo
 
-Aggiornato: 7 novembre 2026. Repository privato. Le issue pianificano lavoro futuro; non dimostrano esecuzione o compatibilità hardware.
+Aggiornato: 7 novembre 2026. Le issue pianificano lavoro futuro; non dimostrano esecuzione o compatibilità hardware.
 
 Per lo stato operativo aggiornato e i collegamenti alle issue vedere la [roadmap](roadmap.md).
 
@@ -48,7 +48,7 @@ Stime in giornate di lavoro, non scadenze o garanzie di successo sperimentale. I
 - Richiedere una GPU non prova di averla usata; fallback CPU e provider ignoto non validano GPU.
 - Il risultato su una console non convalida l'altra. La review indipendente resta un gate distinto dalla validazione schema.
 - Nessuna scadenza per il successo WinML/GPU/LLM; prevedere esiti unsupported e failure.
-- Repository e preview restano privati; cambio audience e pubblicazione pubblica fuori da questo piano.
+- La preview resta privata; cambio audience e pubblicazione pubblica fuori da questo piano.
 
 ## Correzione toolchain — 7 novembre 2026
 

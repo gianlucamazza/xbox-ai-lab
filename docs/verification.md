@@ -1,6 +1,6 @@
 # Verification record — 7 November 2026
 
-This is a research preview implementation, not a completed production or console-validated release.
+This is a research preview implementation, not a completed production or console-tested release.
 
 | Check                                           | Observed outcome                                                                          |
 | ----------------------------------------------- | ----------------------------------------------------------------------------------------- |
@@ -28,15 +28,15 @@ This artifact is not Xbox execution evidence. EXP-001 remains unverified, with n
 
 ## Dependency changes
 
-Updated Zod to 4.6.7, Vite to 8.3.6 and Lighthouse CI to 0.16.0. Patched transitive basic-ftp and minimatch through explicit overrides (6.2.6 and 11.0.5). Run the full browser/performance suite on a normal CI runner to validate the updated auditing stack before release.
+Updated Zod to 4.6.7, Vite to 8.3.6 and Lighthouse CI to 0.16.0. Patched transitive basic-ftp and minimatch through explicit overrides (6.2.6 and 11.0.5). Run the full browser/performance suite on a normal CI runner to check the updated auditing stack before release.
 
 ## Remaining release work
 
-Run the committed GitHub Actions workflow on a runner that permits browser processes. Retain Playwright/axe and Lighthouse reports, fix any findings, then satisfy the website release checklist before deployment. Reproduce the console protocol independently before making inference compatibility or performance claims. The private GitHub repository is gianlucamazza/xbox-ai-lab. Its first Actions run (42374106825) failed in the web job at npm ci with EUSAGE and missing lockfile dependencies; the model-reference job passed. Browser and performance checks were skipped. This runner-specific installation issue remains open as #1. Nine planning issues are now tracked in docs/issues.md and docs/execution-plan.md; their creation does not mark implementation complete.
+Run the committed GitHub Actions workflow on a runner that permits browser processes. Retain Playwright/axe and Lighthouse reports, fix any findings, then satisfy the website release checklist before deployment. Reproduce the console protocol independently before making inference compatibility or performance claims. The GitHub repository is gianlucamazza/xbox-ai-lab. Its first Actions run (42374106825) failed in the web job at npm ci with EUSAGE and missing lockfile dependencies; the model-reference job passed. Browser and performance checks were skipped. This runner-specific installation issue remains open as #1. Nine planning issues are now tracked in docs/issues.md and docs/execution-plan.md; their creation does not mark implementation complete.
 
 ## Roadmap synchronization — 7 November 2026
 
-Reviewed run 42374743200 for commit 1abb0a2: web failed at npm ci; model-reference succeeded. No browser quality gate passed in that run. Issues #1–#9 now carry explicit execution status, prerequisite links and milestone identifiers. docs/roadmap.md and the /roadmap source reflect the same reviewed snapshot. Planning updates do not resolve #1 or validate console execution.
+Reviewed run 42374743200 for commit 1abb0a2: web failed at npm ci; model-reference succeeded. No browser quality gate passed in that run. Issues #1–#9 now carry explicit execution status, prerequisite links and milestone identifiers. docs/roadmap.md and the /roadmap source reflect the same reviewed snapshot. Planning updates do not resolve #1 or check console execution.
 
 ## Linux-toolchain correction — 7 November 2026
 

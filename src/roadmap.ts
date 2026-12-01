@@ -129,7 +129,7 @@ export const roadmapItems = [
     acceptance:
       "Deploy the exact verified commit privately; smoke-test all routes and downloads, preserve provenance and document rollback.",
     description:
-      "Keep independent-project branding and pending hardware status visible. Repository and preview access remain private.",
+      "Keep independent-project branding and pending hardware status visible. Preview access remains private.",
   },
   {
     issue: 9,

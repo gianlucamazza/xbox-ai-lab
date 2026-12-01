@@ -22,4 +22,4 @@
 - [ ] Independent physical-console reproduction
 - [ ] Screen reader and controller review for WCAG 2.2 AA target
 
-Do not call this a console-validated inference release before the second group is complete. Publish a research preview only when the website gates pass, with all console limitations visible. Actual gate results belong in verification.md; unchecked boxes are not pass claims.
+Do not call this a console-tested inference release before the second group is complete. Publish a research preview only when the website gates pass, with all console limitations visible. Actual gate results belong in verification.md; unchecked boxes are not pass claims.

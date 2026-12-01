@@ -2,7 +2,7 @@
 
 Independent, MIT-licensed research website. Not affiliated with Microsoft or Xbox.
 
-Research preview 0.1. No physical console validation or inference benchmarks are claimed.
+Research preview 0.1. No physical console tests or inference benchmarks are claimed.
 
 ## Clean checkout
 
@@ -47,6 +47,6 @@ The primary planned path reuses [uwp-crossbuild](https://github.com/gianlucamazz
 
 Read [the pinned toolchain review](docs/linux-toolchain-review.md), [ADR-002](docs/ADR-002.md) and [manual validation](docs/manual-validation.md). The cross-builder needs LLVM and official SDK components, running some SDK tools under Wine. It does not compile .xaml files or the C# Probe.cs reference. Issue #3 must implement the native programmatic-UI probe before the lab can claim a cross-built application.
 
-Upstream documents one Series S launch and GGUF loading. This lab has not reproduced EXP-001 or imported those claims as validated evidence. Package installation, app launch, model loading and numerical inference remain separate gates. Windows/Visual Studio is retained as an alternative reference path.
+Upstream documents one Series S launch and GGUF loading. This lab has not reproduced EXP-001 and does not treat those claims as its own evidence. Package installation, app launch, model loading and numerical inference remain separate gates. Windows/Visual Studio is retained as an alternative reference path.
 
-Private repository: https://github.com/gianlucamazza/xbox-ai-lab. docs/issues.md links to the prioritized GitHub issues; docs/execution-plan.md defines dependencies, acceptance gates and milestones. Source is also available through the downloadable archive.
+Repository: https://github.com/gianlucamazza/xbox-ai-lab. docs/issues.md links to the prioritized GitHub issues; docs/execution-plan.md defines dependencies, acceptance gates and milestones. Source is also available through the downloadable archive.
